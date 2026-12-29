@@ -1,0 +1,5 @@
+release/
+*.exe
+*.dmg
+*.blockmap
+.DS_Store
